@@ -159,6 +159,7 @@
   };
 
   const paperRankMap = {
+    "Preserve and Reconcile: Complementarity-Guided Tri-Stream Learning for PET-CT Lung Tumor Segmentation": { zh: "CCF A", en: "CCF A" },
     "Depth-Assisted Mamba with Adapter Tuning for Rail Surface Defect Detection": { zh: "CCF C", en: "CCF C" },
     "RA-COD: Retrieval-Augmented Camouflaged Object Detection": { zh: "CCF A", en: "CCF A" },
     "Du-CIPT: Dual Cross-Modal Interactive Pyramid Transformer for RGB-Thermal Salient Object Detection and Segmentation": { zh: "CCF C", en: "CCF C" },
@@ -183,7 +184,7 @@
     const titleElement = paper.querySelector(".paper-title");
     if (!titleElement) return;
 
-    const title = titleElement.textContent.trim();
+    const title = titleElement.textContent.replace(/\s+/g, " ").trim();
     const imageName = paperImageMap[title];
     const rank = paperRankMap[title];
     const pdfLink = Array.from(paper.querySelectorAll("a")).find(function (link) {
