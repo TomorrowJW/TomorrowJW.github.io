@@ -139,6 +139,7 @@
   }
 
   const paperImageMap = {
+    "Preserve and Reconcile: Complementarity-Guided Tri-Stream Learning for PET-CT Lung Tumor Segmentation": "aaai2027-tricofuse.jpg",
     "RA-COD: Retrieval-Augmented Camouflaged Object Detection": "tip2026-ra-cod.jpg",
     "Du-CIPT: Dual Cross-Modal Interactive Pyramid Transformer for RGB-Thermal Salient Object Detection and Segmentation": "image2026-du-cipt.jpg",
     "SPP-SCL: Semi-Push-Pull Supervised Contrastive Learning for Image-Text Sentiment Analysis and Beyond": "aaai2026-spp-scl.jpg",
