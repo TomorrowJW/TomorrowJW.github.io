@@ -394,38 +394,9 @@
         venue.insertAdjacentElement("afterend", badge);
       }
 
-      // Add the paper preview image when a mapping exists.
-      if (!paper.querySelector(".paper-visual")) {
-        const visual = document.createElement(pdfLink ? "a" : "div");
-        visual.className = "paper-visual";
-
-        if (pdfLink) {
-          visual.href = pdfLink.getAttribute("href");
-          visual.setAttribute("aria-label", "Open PDF preview: " + title);
-        }
-
-        if (imageName) {
-          const image = document.createElement("img");
-          image.src = "./images/papers/" + imageName;
-          image.alt = title + " paper preview";
-          image.loading = "lazy";
-          image.decoding = "async";
-          visual.appendChild(image);
-        } else {
-          visual.classList.add("paper-visual--placeholder");
-
-          const label = document.createElement("strong");
-          label.textContent = "Paper Preview";
-
-          const note = document.createElement("small");
-          note.textContent = "Preview pending";
-
-          visual.appendChild(label);
-          visual.appendChild(note);
-        }
-
-        paper.appendChild(visual);
-      }
+      paper.querySelectorAll(".paper-visual").forEach(function (visual) {
+        visual.remove();
+      });
     }
 
     loadPublicationsPage()
