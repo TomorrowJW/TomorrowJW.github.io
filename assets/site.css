@@ -1440,4 +1440,9 @@ main { display: block; }
     padding-right: 8px;
   }
 }
-
+/* 首页近期消息：默认中文版 */
+body.lang-zh:not(.theme-q) section[aria-labelledby="news-title"] .timeline {
+  max-height: 200px;
+  min-height: 0;
+  overflow-y: auto;
+}
