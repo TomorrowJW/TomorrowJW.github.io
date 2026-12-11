@@ -1294,3 +1294,40 @@ main { display: block; }
     padding-right: 8px;
   }
 }
+
+/* Master's student list scrolling */
+.student-list-scroll--master {
+  max-height: 280px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #9bb6cc transparent;
+  overscroll-behavior: contain;
+}
+
+/* Chrome / Edge / Safari */
+.student-list-scroll--master::-webkit-scrollbar {
+  width: 6px;
+}
+
+.student-list-scroll--master::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.student-list-scroll--master::-webkit-scrollbar-thumb {
+  background: #9bb6cc;
+  border-radius: 10px;
+}
+
+.student-list-scroll--master::-webkit-scrollbar-thumb:hover {
+  background: #547b9b;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .student-list-scroll--master {
+    max-height: 240px;
+    padding-right: 8px;
+  }
+}
