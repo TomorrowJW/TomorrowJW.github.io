@@ -829,10 +829,14 @@ main { display: block; }
 .student-status { margin-top: 18px; }
 .student-status + .student-status { margin-top: 24px; }
 
-.student-status > h3 {
-  margin: 0 0 6px;
-  color: #333333;
-  font-size: 18px;
+/* Master's and undergraduate section titles */
+.student-status > h3,
+.student-status > .student-card > h3 {
+  margin: 2px 0 5px;
+  color: var(--blue);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
 }
 
 .student-period {
