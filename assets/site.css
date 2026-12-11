@@ -1382,3 +1382,62 @@ main { display: block; }
     padding-right: 8px;
   }
 }
+
+
+/* ==========================================
+   Homepage Recent News - Scrollable Timeline
+   ========================================== */
+
+.news-timeline-scroll {
+  max-height: 390px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #9bb6cc transparent;
+  overscroll-behavior: contain;
+}
+
+.news-timeline-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.news-timeline-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.news-timeline-scroll::-webkit-scrollbar-thumb {
+  background: #9bb6cc;
+  border-radius: 10px;
+}
+
+.news-timeline-scroll::-webkit-scrollbar-thumb:hover {
+  background: #547b9b;
+}
+
+/* Each news item */
+.news-timeline-scroll .timeline li {
+  position: relative;
+  padding-left: 22px;
+}
+
+/* Blue bullet before each news item */
+.news-timeline-scroll .timeline li::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2878b8;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .news-timeline-scroll {
+    max-height: 360px;
+    padding-right: 8px;
+  }
+}
+
