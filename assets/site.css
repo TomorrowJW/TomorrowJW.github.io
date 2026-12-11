@@ -1335,3 +1335,51 @@ main { display: block; }
     padding-right: 8px;
   }
 }
+
+
+/* ==========================================
+   Competition achievements - year scrolling
+   ========================================== */
+
+.achievement-list-scroll {
+  max-height: 460px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #9bb6cc transparent;
+  overscroll-behavior: contain;
+}
+
+/* Chrome / Edge / Safari scrollbar */
+.achievement-list-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.achievement-list-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.achievement-list-scroll::-webkit-scrollbar-thumb {
+  background: #9bb6cc;
+  border-radius: 10px;
+}
+
+.achievement-list-scroll::-webkit-scrollbar-thumb:hover {
+  background: #547b9b;
+}
+
+/* Keep the original achievement list layout */
+.achievement-list-scroll .achievement-list {
+  margin-top: 5px;
+  margin-bottom: 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .achievement-list-scroll {
+    max-height: 380px;
+    padding-right: 8px;
+  }
+}
+
