@@ -1249,9 +1249,9 @@ main { display: block; }
 }
 
 
-/* Alumni student list scrolling */
+/* Undergraduate students - unified scrolling */
 .student-list-scroll {
-  max-height: 360px;
+  max-height: 500px;
   overflow-y: auto;
   overflow-x: hidden;
   padding-right: 12px;
@@ -1278,7 +1278,11 @@ main { display: block; }
   background: #547b9b;
 }
 
-/* Student list spacing */
+/* Student cards */
+.student-list-scroll .student-card {
+  margin-bottom: 20px;
+}
+
 .student-list-scroll .student-list {
   margin-bottom: 0;
 }
@@ -1286,8 +1290,7 @@ main { display: block; }
 /* Mobile */
 @media (max-width: 768px) {
   .student-list-scroll {
-    max-height: 300px;
+    max-height: 400px;
     padding-right: 8px;
   }
 }
-
